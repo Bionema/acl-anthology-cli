@@ -33,7 +33,7 @@ The application supports author-based and keyword-based searches and exports pub
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/acl_anthology_cli.git
+git clone https://github.com/Bionema/acl_anthology_cli.git
 cd acl_anthology_cli
 ```
 
