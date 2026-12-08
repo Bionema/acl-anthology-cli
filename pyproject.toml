@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acl-anthology-cli"
+version = "0.1.0"
+description = "A command-line tool to search and export ACL Anthology bibliography metadata."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "acl-anthology",
+    "requests",
+    "pandas"
+]
+
+[project.scripts]
+acl-search = "acl_anthology_cli.cli:src"
+
+[tool.setuptools.packages.find]
+where = ["src"]
